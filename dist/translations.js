@@ -1,5 +1,10 @@
 (()=>{
 const rows=[
+["My Arc portfolio is live in Holder Center. Connect an Arc wallet to view balances, DeFi positions and debt.", "Arc 投资组合已在 Holder Center 上线。连接 Arc 钱包即可查看余额、DeFi 仓位和债务。", "Holder CenterでArcポートフォリオを利用できます。Arcウォレットを接続すると残高、DeFiポジション、借入を確認できます。", "मेरा Arc पोर्टफोलियो Holder Center में उपलब्ध है। बैलेंस, DeFi पोज़िशन और ऋण देखने के लिए Arc वॉलेट जोड़ें।", "Mi cartera en Arc ya está activa en Holder Center. Conecta una wallet de Arc para consultar saldos, posiciones DeFi y deuda."],
+["AI controls preview: test CofferHouse model selection, spending limits and cost estimates.", "AI 控制预览：测试 CofferHouse 的模型选择、支出限额和成本估算。", "AI設定のプレビュー：CofferHouseのモデル選択、支出上限、費用見積もりを試せます。", "AI नियंत्रण का पूर्वावलोकन: CofferHouse के मॉडल चयन, खर्च सीमा और लागत अनुमान आज़माएँ।", "Vista previa de controles de IA: prueba la selección de modelos, los límites de gasto y los costos estimados de CofferHouse."],
+["Research tools include Circle Gateway balances, Meteora on Solana and market data from Lighter on Robinhood Chain and Coinbase spot.", "研究工具包括 Circle Gateway 余额、Solana 上的 Meteora，以及 Robinhood Chain 上的 Lighter 和 Coinbase 现货市场数据。", "調査ツールではCircle Gatewayの残高、Solana上のMeteora、Robinhood Chain上のLighterとCoinbase現物の市場データを確認できます。", "रिसर्च टूल में Circle Gateway बैलेंस, Solana पर Meteora और Robinhood Chain पर Lighter व Coinbase स्पॉट का बाज़ार डेटा शामिल है।", "Las herramientas de investigación incluyen saldos de Circle Gateway, Meteora en Solana y datos de mercado de Lighter en Robinhood Chain y de Coinbase spot."],
+["Arc portfolio live in Holder Center", "Arc 投资组合已在 Holder Center 上线", "Holder CenterでArcポートフォリオを提供中", "Arc पोर्टफोलियो Holder Center में उपलब्ध", "Cartera de Arc activa en Holder Center"],
+["AI budget and routing preview available", "AI 预算和路由预览已开放", "AI予算とルーティングのプレビューを提供中", "AI बजट और रूटिंग का पूर्वावलोकन उपलब्ध", "Vista previa de presupuestos y selección de modelos de IA"],
 ['LANGUAGE','语言','言語','भाषा','IDIOMA'],
 ['Skip to the book','跳到手册','ブックへ移動','पुस्तिका पर जाएँ','Ir al libro'],
 ['PAGE','页','ページ','पृष्ठ','PÁGINA'],
